@@ -1,4 +1,5 @@
 # Powerful Tools, all in one Repo
+# All Tools are Windows 10 / 11
 ## (Also By the Way we do not own any of the scripts and attempt to credit the Devs / Owners)
 
 # Menu - Recommended
