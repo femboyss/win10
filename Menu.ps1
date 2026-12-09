@@ -1,4 +1,4 @@
-$BaseUrl = "https://raw.githubusercontent.com/femboyss/win10/main"
+$BaseUrl = "https://raw.githubusercontent.com/34jp/win10/main"
 
 # Older Windows 10 builds may not use TLS 1.2 by default
 try {
@@ -159,7 +159,7 @@ while ($running) {
 }
 
 Write-Host ""
-Write-Host "Dev: femboyss" -ForegroundColor Cyan
-Write-Host "Website: https://github.com/femboyss" -ForegroundColor Cyan
-Write-Host "Thanks for using https://github.com/femboyss/win10" -ForegroundColor Cyan
+Write-Host "Dev: 34jp" -ForegroundColor Cyan
+Write-Host "Website: https://github.com/34jp" -ForegroundColor Cyan
+Write-Host "Thanks for using https://github.com/34jp/win10" -ForegroundColor Cyan
 Write-Host ""
